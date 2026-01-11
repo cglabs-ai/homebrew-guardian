@@ -5,14 +5,14 @@ Homebrew tap for [Guardian](https://guardian.sh) - Stop AI slop before it hits y
 ## Installation
 
 ```bash
-brew tap forrest-aleq/guardian
+brew tap cglabs-ai/guardian
 brew install guardian
 ```
 
 Or in a single command:
 
 ```bash
-brew install forrest-aleq/guardian/guardian
+brew install cglabs-ai/guardian/guardian
 ```
 
 ## Usage
@@ -39,5 +39,5 @@ brew upgrade guardian
 
 ```bash
 brew uninstall guardian
-brew untap forrest-aleq/guardian
+brew untap cglabs-ai/guardian
 ```
